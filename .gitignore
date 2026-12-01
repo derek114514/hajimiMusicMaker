@@ -1,0 +1,21 @@
+# 运行环境与缓存
+.venv/
+__pycache__/
+*.pyc
+work/
+output/
+
+# 本机配置
+.claude/
+
+# 测试歌曲（有版权或体积大，不上传；来源写在 README 里）
+songs/
+
+# 可选的 GAME 音符模型（200MB，超过 GitHub 单文件上限）与第三方源码
+models/game/
+third_party/
+
+# 同一文件夹里的其他项目，与哈基米无关
+nova-island/
+nova-pack/
+NOVA-*.zip

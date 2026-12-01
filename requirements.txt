@@ -1,0 +1,21 @@
+# torch / torchaudio 和 basic-pitch 由「安装环境.bat」单独安装：
+#   torch 要从 PyTorch 的 CUDA 源装；basic-pitch 声明依赖 tensorflow（Python 3.12 装不上），
+#   实际走 onnxruntime，所以用 --no-deps 装。
+numpy==1.26.4
+scipy==1.17.1
+librosa==0.11.0
+soundfile==0.14.0
+gradio==6.31.0
+demucs==4.1.0
+torchfcpe==0.0.4
+pedalboard==0.9.26
+pyloudnorm==0.2.0
+onnxruntime==1.31.1
+resampy==0.4.3
+pretty-midi==0.2.11.post0
+mido==1.3.3
+mir-eval==0.8.2
+scikit-learn==1.9.1
+typing-extensions==4.16.0
+matplotlib==3.11.2
+soundcard==0.4.6
